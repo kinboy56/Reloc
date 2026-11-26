@@ -1,0 +1,4 @@
+/* Reloc ja - InfoPlist */
+"NSLocalNetworkUsageDescription" = "Reloc はローカルネットワーク経由でこのデバイスを検出してペアリングします。ループバックはお使いの外部プロキシが提供します。";
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "位置情報の注入中に Reloc をバックグラウンドで動作させ続け、システムのサスペンドによる位置情報の無効化を防ぐために使用します。";
+"NSLocationWhenInUseUsageDescription" = "位置情報の注入中に Reloc をバックグラウンドで動作させ、システムの位置情報サービスの購読をトリガするために使用します。";
