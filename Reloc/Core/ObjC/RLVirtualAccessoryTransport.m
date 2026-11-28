@@ -47,11 +47,20 @@ static NSString *RLVirtualLocalized(NSString *key) {
     NSString *code = nil;
     if ([pref isEqualToString:@"en"]) {
         code = @"en";
+    } else if ([pref isEqualToString:@"ja"]) {
+        code = @"ja";
     } else if ([pref isEqualToString:@"zh-Hans"]) {
         code = @"zh-Hans";
     } else {
         NSString *sys = NSBundle.mainBundle.preferredLocalizations.firstObject ?: NSLocale.preferredLanguages.firstObject ?: @"en";
-        code = [sys.lowercaseString hasPrefix:@"zh"] ? @"zh-Hans" : @"en";
+        NSString *lower = sys.lowercaseString;
+        if ([lower hasPrefix:@"zh"]) {
+            code = @"zh-Hans";
+        } else if ([lower hasPrefix:@"ja"]) {
+            code = @"ja";
+        } else {
+            code = @"en";
+        }
     }
     NSString *path = [NSBundle.mainBundle pathForResource:code ofType:@"lproj"];
     NSBundle *bundle = path ? [NSBundle bundleWithPath:path] : NSBundle.mainBundle;

@@ -3,6 +3,7 @@ import Foundation
 public enum AppLanguage: String, CaseIterable, Codable, Identifiable, Sendable {
     case system
     case en
+    case ja
     case zhHans = "zh-Hans"
 
     public var id: String { rawValue }
@@ -11,6 +12,7 @@ public enum AppLanguage: String, CaseIterable, Codable, Identifiable, Sendable {
         switch self {
         case .system: return L10n.tr("settings.language.system")
         case .en: return "English"
+        case .ja: return "日本語"
         case .zhHans: return "简体中文"
         }
     }
@@ -19,6 +21,7 @@ public enum AppLanguage: String, CaseIterable, Codable, Identifiable, Sendable {
         switch self {
         case .system: return .autoupdatingCurrent
         case .en: return Locale(identifier: "en")
+        case .ja: return Locale(identifier: "ja")
         case .zhHans: return Locale(identifier: "zh-Hans")
         }
     }
@@ -39,11 +42,16 @@ public enum L10n {
         switch currentLanguage {
         case .en:
             return "en"
+        case .ja:
+            return "ja"
         case .zhHans:
             return "zh-Hans"
         case .system:
             let preferred = Bundle.main.preferredLocalizations.first ?? Locale.preferredLanguages.first ?? "en"
-            return preferred.lowercased().hasPrefix("zh") ? "zh-Hans" : "en"
+            let lower = preferred.lowercased()
+            if lower.hasPrefix("zh") { return "zh-Hans" }
+            if lower.hasPrefix("ja") { return "ja" }
+            return "en"
         }
     }
 

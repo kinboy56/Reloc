@@ -1,0 +1,277 @@
+/* Tabs & Common */
+"tab.location" = "位置情報";
+"tab.settings" = "設定";
+"tab.logs" = "計測とログ";
+"common.alert.title" = "お知らせ";
+"common.ok" = "OK";
+"common.cancel" = "キャンセル";
+"common.close" = "閉じる";
+"common.save" = "保存";
+"common.apply" = "適用";
+"common.delete" = "削除";
+"common.rename" = "名前を変更";
+"common.clear" = "消去";
+"common.retry" = "再試行";
+"common.stop" = "停止";
+"common.restore" = "復元";
+"common.enable" = "設定を開く";
+
+/* Appearance, Map Sources & Styles */
+"appearance.system" = "システム設定に従う";
+"appearance.light" = "ライト";
+"appearance.dark" = "ダーク";
+
+"map.source.apple" = "Appleマップ（標準）";
+"map.source.esri_street" = "道路地図（Esri・WGS-84）";
+"map.source.osm" = "OpenStreetMap（オープンソース・WGS-84）";
+"map.source.esri_satellite" = "衛星写真（Esri・WGS-84）";
+
+"map.source.apple.short" = "Appleマップ";
+"map.source.esri_street.short" = "道路地図";
+"map.source.osm.short" = "OSMマップ";
+"map.source.esri_satellite.short" = "衛星写真";
+
+"map.style.standard" = "標準";
+"map.style.satellite" = "航空写真";
+"map.style.hybrid" = "ハイブリッド";
+
+/* Settings */
+"settings.title" = "設定";
+"settings.section.location" = "位置情報オプション";
+"settings.nmea_interval" = "NMEA送信間隔・%.1f秒";
+"settings.duration" = "経過時間";
+"settings.duration.continuous" = "常時動作";
+"settings.duration.seconds" = "%d秒";
+"settings.duration.hours" = "%d時間";
+"settings.gcj02" = "中国本土マップ GCJ-02 座標補正";
+"settings.micro_jitter" = "自然なゆらぎ（±0.6mのGPS誤差）";
+"settings.background_mode.title" = "バックグラウンド動作";
+"settings.background_mode.always" = "ネイティブ位置情報モード有効（音声不使用）";
+"settings.background_mode.upgrade_hint" = "ロック画面での長時間安定動作のため、位置情報権限を「常に」にすることをおすすめします";
+"settings.background_mode.action" = "設定を開く";
+"settings.background_mode.footer" = "無音オーディオによる常駐を廃止し、iOS標準の位置情報バックグラウンド動作のみを使用します。音声の競合がなく省電力です。長時間のロック画面運用には「設定」でRelocの位置情報権限を「常に」にしてください。";
+"settings.section.appearance" = "マップと外観";
+"settings.appearance" = "外観モード";
+"settings.language" = "言語";
+"settings.language.system" = "システム設定に従う";
+"settings.map_source" = "マップの提供元";
+"settings.apple_map_style" = "Appleマップのスタイル";
+"settings.appearance.footer" = "標準ではAppleマップ（MapKitネイティブ）を使用します。高徳地図の表記を含まない国際WGS-84マップを使いたい場合は、道路地図・OpenStreetMap・衛星写真に切り替えられます。";
+"settings.section.shortcuts" = "ショートカット";
+"settings.shortcuts.start_summary" = "お気に入り選択 → 位置固定開始 → 位置情報設定画面へ移動";
+"settings.shortcuts.stop_summary" = "位置固定停止 → 7秒ガイド表示＆位置情報設定画面へ移動して復元";
+"settings.shortcuts.open_app" = "Apple「ショートカット」を開く";
+"settings.shortcuts.copy_prefs_title" = "位置情報設定画面のURLをコピー";
+"settings.shortcuts.copied" = "コピーしました";
+"settings.shortcuts.footer" = "「ショートカット」アプリでRelocを検索すると上記のアクションを追加できます。手動で画面遷移を組み合わせる場合は、「仮想位置を開始」の後に「URLを開く」で prefs:root=Privacy&path=LOCATION を指定してください。";
+
+/* Map Picker */
+"map.search.placeholder" = "場所を検索、または「緯度, 経度」を入力";
+"map.search.clear" = "検索をクリア";
+"map.search.manual" = "座標を入力";
+"map.menu.source" = "マップの提供元";
+"map.menu.style" = "Appleマップのスタイル";
+"map.menu.coordinates" = "座標";
+"map.menu.manual_input" = "緯度・経度を入力";
+"map.pin.active" = "現在地";
+"map.pin.pending" = "変更予定の位置";
+"map.unknown_place" = "名称未設定の地点";
+"map.selected_place" = "選択中の位置";
+"map.geocoding" = "住所を取得中…";
+"map.wgs84_coord" = "WGS-84座標";
+
+"map.status.confirmed" = "外部GPS反映済み ✓";
+"map.status.pending_refresh" = "反映待ち・ACK %d";
+"map.status.switching" = "位置を切り替え中・ACK %d";
+"map.status.auth_refresh" = "認証済み・更新待ち";
+"map.status.auth_waking" = "認証完了・位置情報サービスを起動中…";
+"map.status.connecting" = "位置固定を開始中…";
+"map.status.idle" = "準備完了・地点を選んで開始";
+
+"map.altitude.resolving" = "標高を取得中…";
+"map.altitude.value" = "標高 %.1fm";
+
+"map.interrupted.title" = "前回の位置固定が予期せず中断されました";
+"map.interrupted.subtitle" = "前回の位置を復元：%@";
+
+"map.stop_confirm.title" = "位置固定を停止して本来の現在地に戻しますか？";
+"map.stop_confirm.button" = "停止して戻す";
+"map.stop_confirm.message" = "停止すると、システムは徐々に本来のGPS現在地へ戻ります。";
+
+"map.permission.denied" = "位置情報の権限がオフのため、外部GPSを自動で反映できません";
+"map.permission.reduced" = "「正確な位置情報」がオフのため、外部GPSの反映に失敗またはずれる場合があります";
+"map.restored.notice" = "本来のGPS現在地に戻りました";
+"map.last_error" = "前回のエラー：%@";
+
+"map.button.update_location" = "この位置へ更新";
+"map.button.stop_restore" = "停止して戻す";
+"map.button.start" = "位置を固定";
+
+"map.restore.banner.stale" = "外部GPSは切断されましたが、システムに前回の位置が残っています（室内などGPS電波が弱い場所で起こりやすい現象です）。下のボタンから位置情報サービスを更新すると、すぐに本来の現在地へ戻ります。";
+"map.restore.banner.button" = "位置情報サービスを更新（本来の現在地に戻す）";
+"map.restore.banner.working" = "切断信号を送信しました。本来のGPS現在地を再取得しています…";
+"map.restore.banner.refresh_now" = "今すぐ更新";
+
+"map.live.confirmed.title" = "外部GPSが正常に反映されました";
+"map.live.confirmed.subtitle" = "外部GPSとして認識されました（isProducedByAccessory = true）。このまま他のアプリへ切り替えられます";
+"map.live.waiting_sub.detail" = "MFi認証は完了しましたが、システムがまだ外部GPSを認識していません。下のボタンから位置情報サービスを更新（7秒ガイド付き）して反映してください。";
+"map.live.pending_lock.detail" = "NMEAは接続済みですが、システムが以前の現在地キャッシュを使い続けています。下のボタンから位置情報サービスを更新（7秒ガイド付き）すると、確実に切り替えられます。";
+"map.live.pending_lock.distant_detail" = "本来の現在地から15km以上離れているため、システムのWi-Fi・基地局フィルタ（CLNmeaScreener）によりブロックされました。下のボタンから位置情報サービスを更新してください。長距離の連続移動時は機内モード（Wi-Fi・モバイル通信オフ）を推奨します。";
+"map.live.refresh_button" = "位置情報サービスを更新（ガイド付き）";
+"map.live.connecting" = "外部GPS経路を確立し、MFi認証を実行中…";
+"map.live.waking_sub" = "認証に成功しました。システムへの外部GPS反映を開始中…";
+"map.live.injecting" = "NMEA座標を送信中…システムによる外部GPSの認識を待っています";
+"map.live.force_refresh" = "強制更新";
+
+"map.search.error.not_found" = "該当する場所が見つかりませんでした。別のキーワードをお試しください";
+"map.search.error.throttled" = "検索回数が多すぎます。しばらくしてから再試行してください";
+"map.search.error.network" = "検索に失敗しました。ネットワーク接続を確認してください";
+
+/* Places Sheet */
+"places.title" = "お気に入りとルート";
+"places.picker" = "カテゴリ";
+"places.tab.favorites" = "お気に入り (%d)";
+"places.tab.routes" = "ルート (%d)";
+"places.tab.recents" = "履歴 (%d)";
+"places.save_current.header" = "選択中の地点をお気に入りに追加";
+"places.name.placeholder" = "名称を入力";
+"places.favorites.header" = "お気に入り一覧";
+"places.favorites.empty" = "お気に入りの地点はありません";
+"places.routes.save_current" = "現在のルートを保存";
+"places.routes.header" = "保存済みルート";
+"places.routes.empty" = "保存済みルートはありません。ルートモードで作成後、ブックマークから保存できます";
+"places.recents.header" = "最近使った地点（最大30件）";
+"places.recents.empty" = "最近の履歴はありません";
+"places.rename.title" = "名前を変更";
+"places.rename.placeholder" = "新しい名前";
+
+/* Mode & Trajectory Simulation */
+"mode.fixed" = "固定";
+"mode.route" = "ルート";
+"route.search.placeholder" = "出発地・経由地・目的地を検索して追加";
+"route.preset.walking" = "徒歩";
+"route.preset.running" = "ランニング";
+"route.preset.cycling" = "自転車";
+"route.preset.driving" = "車";
+"route.loop.once" = "片道";
+"route.loop.round_trip" = "往復";
+"route.loop.closed" = "周回";
+"route.realistic.short" = "リアル";
+"route.speed.label" = "移動速度";
+"route.button.start" = "ルート移動を開始";
+"route.button.pause" = "一時停止";
+"route.button.resume" = "再開";
+"route.pin.start" = "出発地";
+"route.pin.end" = "目的地";
+"route.pin.via" = "経由地 %d";
+"route.planning.calculating" = "道路沿いのルートを計算中…";
+"route.planning.empty_title" = "道路沿いルート移動";
+"route.planning.empty_subtitle" = "地図をタップまたは検索して出発地と目的地を追加（経由地も追加可能）";
+"route.planning.need_end_title" = "出発地を選択済み・地図をタップして目的地を追加";
+"route.planning.start_selected" = "出発地：%@";
+"route.planning.ready_title" = "道路ルート・%@";
+"route.planning.ready_subtitle" = "経由地 %dか所・所要目安 %@";
+"route.notice.straight_fallback" = "このエリアには道路データがないため、直線ルートで補間しました";
+"route.notice.partial_fallback" = "一部区間に道路データがないため、直線で接続しました";
+"route.status.waiting_lock" = "出発地の反映を待っています…";
+"route.status.waiting_relock" = "システムにより解除またはブロックされました。再反映を待機中…";
+"route.status.moving" = "ルート移動中";
+"route.status.moving_lap" = "ルート移動中・%d周目";
+"route.status.paused" = "一時停止中（現在地点で固定）";
+"route.status.completed" = "目的地に到着しました（現在地点で固定）";
+"route.eta.done" = "到着済み";
+"route.save.title" = "ルートを保存";
+"route.save.placeholder" = "ルート名を入力";
+"route.save.message" = "現在の道路ルート、移動モード、速度設定を保存します。";
+
+/* Starter Favorites */
+"favorite.tokyo_station.name" = "東京駅";
+"favorite.tokyo_station.subtitle" = "東京都千代田区";
+"favorite.taipei_101.name" = "台北101";
+"favorite.taipei_101.subtitle" = "台北市信義区";
+
+/* Manual Coordinate Sheet */
+"manual.title" = "座標を入力";
+"manual.section.header" = "WGS-84座標と標高";
+"manual.lat.placeholder" = "緯度 (-90 ~ 90)";
+"manual.lon.placeholder" = "経度 (-180 ~ 180)";
+"manual.alt.placeholder" = "標高 (m、空欄で地形標高を自動取得)";
+"manual.footer.invalid" = "有効な緯度（-90〜90）、経度（-180〜180）、標高（-500〜50000m）を入力してください。";
+"manual.footer.hint" = "標高を空欄にすると座標から地形標高を自動取得します。数値を入力するとその標高で固定されます。";
+"manual.favorite.header" = "お気に入りに保存（任意）";
+"manual.favorite.placeholder" = "地点名";
+
+/* Protocol Logs & Telemetry */
+"logs.title" = "位置計測とログ";
+"logs.category.all" = "すべて";
+"logs.category.nmea" = "NMEA";
+"logs.category.errors" = "エラー";
+"logs.events_count" = "%d件のイベント";
+"logs.empty.title" = "イベントログはまだありません";
+"logs.empty.subtitle" = "位置固定を開始すると、ハンドシェイクやNMEAデータ送受信のログがリアルタイムで表示されます。";
+"logs.search.prompt" = "イベントを絞り込み（例：FFFA / acknowledged）";
+"logs.telemetry.title" = "CoreLocation リアルタイム計測";
+"logs.telemetry.monitoring" = "システムの位置情報ソースをリアルタイム監視中";
+"logs.telemetry.idle" = "外部GPSとして認識されているか確認";
+"logs.telemetry.start" = "計測を開始";
+"logs.telemetry.coords" = "緯度 / 経度";
+"logs.telemetry.acc_alt" = "精度 / 標高";
+"logs.telemetry.simulated" = "ソフトウェア疑似位置";
+"logs.telemetry.accessory" = "外部GPS由来";
+"logs.telemetry.hint" = "右上の「計測を開始」をタップすると、iOSのsourceInformationに含まれるソフトウェア疑似位置フラグと外部GPSフラグをリアルタイムで確認できます。";
+
+/* PiP Location Refresh Guide */
+"pip.header" = "Reloc・位置情報切り替えガイド";
+"pip.step_badge" = "ステップ %d/3・リアルタイム監視";
+"pip.preparing.headline" = "位置情報サービスの更新を準備中…";
+"pip.preparing.subtitle" = "ガイドに従って位置情報サービスをオフ・オンしてください";
+"pip.step1.headline" = "①「位置情報サービス」をオフにする";
+"pip.step1.subtitle" = "オフにすると7秒のカウントダウンが自動で始まります";
+"pip.step1.restore.subtitle" = "外部GPSのキャッシュを消去します。オフにすると7秒カウントダウンが始まります";
+"pip.step2.headline" = "② 位置情報のキャッシュを消去中";
+"pip.step2.restore.headline" = "② 外部GPSの残留キャッシュを消去中";
+"pip.step2.subtitle" = "カウントダウンが終わるまで「位置情報サービス」をオフのままにしてください";
+"pip.step3.enable.headline" = "③「位置情報サービス」を再度オンにしてください";
+"pip.step3.enable.subtitle" = "スイッチをオンにすると、自動で外部GPSに切り替わります";
+"pip.step3.restore.subtitle" = "スイッチをオンにすると、すぐに本来のGPS現在地へ戻ります";
+"pip.step3.reopened.headline" = "③ 位置情報サービスがオンになりました";
+"pip.step3.reopened.subtitle" = "外部GPSへ切り替え中…1〜2秒お待ちください";
+"pip.step3.subscribed.headline" = "③ 外部GPSが再認識されました";
+"pip.step3.subscribed.subtitle" = "指定座標へ切り替え中…1〜2秒お待ちください";
+"pip.step3.restoring.headline" = "③ 本来の現在地を再取得中…";
+"pip.step3.restoring.subtitle" = "位置情報サービスがオンになりました。1〜2秒お待ちください";
+"pip.countdown.seconds" = "%d秒";
+"pip.countdown.now" = "今すぐ再度オンにしてください！";
+"pip.finish.succeeded.headline" = "外部GPSによる位置固定が完了しました";
+"pip.finish.succeeded.message" = "「%@」に固定しました。そのまま他のアプリを利用できます";
+"pip.finish.restored.headline" = "本来の現在地に戻りました";
+"pip.finish.restored.message" = "本来のGPS現在地に戻りました。そのまま他のアプリを利用できます";
+"pip.finish.cancelled.headline" = "位置情報サービスの更新をキャンセルしました";
+"pip.finish.stopped.message" = "位置固定を停止しました";
+
+/* Errors */
+"error.mfi_unavailable" = "内蔵のアクセサリ認証コンポーネントを利用できません。アプリを再インストールしてください。";
+"error.virtual.no_framework" = "このiOSでは仮想アクセサリフレームワーク（CoreAccessories）を読み込めません。";
+"error.virtual.no_client" = "このiOSには互換性のあるACCTransportClientがありません。";
+"error.virtual.incompatible_abi" = "仮想アクセサリインターフェースに互換性がありません：%@";
+"error.virtual.socketpair" = "仮想アクセサリのsocketpair作成に失敗しました：%s";
+"error.virtual.create_conn" = "システムにより仮想アクセサリ接続の作成が拒否されました。ログを確認してください。";
+"error.virtual.create_endpoint" = "システムによりiAP2仮想エンドポイントの作成または公開が拒否されました。";
+"error.virtual.no_detection" = "仮想エンドポイントからiAP2検出応答が返りませんでした。";
+
+/* App Intents & Shortcuts */
+"intent.error.permission_denied" = "Relocに位置情報の権限がありません。Relocを開き、「設定」で位置情報権限を「常に」にしてください。";
+"intent.entity.favorite" = "お気に入り地点";
+"intent.param.favorite" = "お気に入り地点";
+"intent.param.auto_jump_settings" = "位置情報設定画面を自動で開く";
+"intent.prompt.choose_favorite" = "固定するお気に入り地点を選択してください";
+
+"intent.start_favorite.title" = "仮想位置を開始";
+"intent.start_favorite.desc" = "お気に入り地点で仮想位置を開始し、7秒更新ガイドを表示して「位置情報サービス」設定画面を開きます（prefs: URLも出力します）。";
+"intent.start_favorite.short" = "位置を固定";
+"Locate ${place} and refresh cache" = "${place} に固定してキャッシュを更新";
+
+"intent.stop.title" = "仮想位置を停止";
+"intent.stop.desc" = "仮想GPSを切断し、7秒復元ガイドを表示して「位置情報サービス」設定画面を開き、本来のGPS現在地に戻します。";
+"intent.stop.short" = "位置固定を停止";
+"Stop virtual location and refresh cache" = "仮想位置を停止して現在地に戻す";
